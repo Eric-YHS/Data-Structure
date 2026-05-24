@@ -1,0 +1,61 @@
+{
+  "repo": {
+    "name": "考研",
+    "namespace": "yuqueyonghuufqdte/kaoyan"
+  },
+  "section": {
+    "title": "数据结构",
+    "uuid": "F_tsZjckCWboKQci"
+  },
+  "emptyBodyPlaceholder": "<!-- empty -->",
+  "documents": [
+    {
+      "file": "notes/01-绪论.md",
+      "title": "01 绪论",
+      "slug": "ds-01-introduction",
+      "docId": 271110915
+    },
+    {
+      "file": "notes/02-线性表.md",
+      "title": "02 线性表",
+      "slug": "ds-02-linear-list",
+      "docId": 271110916
+    },
+    {
+      "file": "notes/03-栈队列和数组.md",
+      "title": "03 栈、队列和数组",
+      "slug": "ds-03-stack-queue-array",
+      "docId": 271110917
+    },
+    {
+      "file": "notes/04-串.md",
+      "title": "04 串",
+      "slug": "ds-04-string",
+      "docId": 271110918
+    },
+    {
+      "file": "notes/05-树与二叉树.md",
+      "title": "05 树与二叉树",
+      "slug": "ds-05-tree-binary-tree",
+      "docId": 271110922
+    },
+    {
+      "file": "notes/06-图.md",
+      "title": "06 图",
+      "slug": "ds-06-graph",
+      "docId": 271110923
+    },
+    {
+      "file": "notes/07-查找.md",
+      "title": "07 查找",
+      "slug": "ds-07-search",
+      "docId": 271110925
+    },
+    {
+      "file": "notes/08-排序.md",
+      "title": "08 排序",
+      "slug": "ds-08-sort",
+      "docId": 271110927
+    }
+  ]
+}
